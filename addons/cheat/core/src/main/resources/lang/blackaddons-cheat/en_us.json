@@ -1,0 +1,1255 @@
+{
+  "addon": {
+    "blackaddons-cheat": "Cheats"
+  },
+  "setting_group": {
+    "menus": "Menus",
+    "experimental": "Experimental",
+    "delays": "Delays",
+    "look_at_filter": "Look At Filter",
+    "item_filter": "Item Filter",
+    "location_conditions": "Location Conditions",
+    "swap_back": "Swap Back",
+    "cheats": "Cheats",
+    "room_colors": "Room Colors",
+    "auto_solve": "Auto Solve",
+    "auto_start": "Auto Start",
+    "first_lever": "First Lever",
+    "second_lever": "Second Lever"
+  },
+  "feature": {
+    "arrowaligntriggerbot": {
+      "name": "Arrow Align Triggerbot",
+      "desc": "Turns the arrows of the F7/M7 arrow align device into place while your crosshair is on them.",
+      "setting": {
+        "click_delay": {
+          "name": "Click Delay",
+          "desc": "Least time between two clicks."
+        }
+      }
+    },
+    "lightsdevicetriggerbot": {
+      "name": "Lights Device Triggerbot",
+      "desc": "Flips the six lights device levers of F7/M7 phase 3 when your crosshair is on one.",
+      "setting": {
+        "click_delay": {
+          "name": "Click Delay",
+          "desc": "Least time between two flips."
+        }
+      }
+    },
+    "norotatebuttontest": {
+      "name": "No Rotate Button Test",
+      "desc": "Alternates silent clicks on the two stone buttons at (-2, 85, -93) and (-2, 85, -90)."
+    },
+    "quickjoincheats": {
+      "setting": {
+        "auto_join_confirm": {
+          "name": "Auto Join Confirm",
+          "desc": "Confirms the Undersized party menu when you queue again while solo in a dungeon."
+        },
+        "silent_menus": {
+          "name": "Silent Menus",
+          "desc": "Open the menus without showing them on screen."
+        },
+        "click_delay": {
+          "name": "Click Delay",
+          "desc": "Wait a random time before clicking instead of clicking at once."
+        },
+        "min_click_delay": {
+          "name": "Min Click Delay",
+          "desc": "Shortest wait before each menu click."
+        },
+        "max_click_delay": {
+          "name": "Max Click Delay",
+          "desc": "Longest wait before each menu click."
+        }
+      }
+    },
+    "autobm": {
+      "name": "Auto BM",
+      "desc": "Automatically upgrades Ballista Mechanic in Kuudra.",
+      "setting": {
+        "min_click_delay": {
+          "name": "Min Click Delay",
+          "desc": "Shortest wait between upgrade clicks."
+        },
+        "max_click_delay": {
+          "name": "Max Click Delay",
+          "desc": "Longest wait between upgrade clicks."
+        },
+        "min_first_click_delay": {
+          "name": "Min First Click Delay",
+          "desc": "Shortest wait before the first upgrade click."
+        },
+        "max_first_click_delay": {
+          "name": "Max First Click Delay",
+          "desc": "Longest wait before the first upgrade click."
+        }
+      }
+    },
+    "autoclicker": {
+      "name": "Auto Clicker",
+      "desc": "Automatically clicks left/right mouse buttons with customizable speeds and filters.",
+      "setting": {
+        "button": {
+          "name": "Button",
+          "option": {
+            "left": "Left",
+            "right": "Right",
+            "both": "Both"
+          }
+        },
+        "min_cps": {
+          "name": "Min CPS"
+        },
+        "max_cps": {
+          "name": "Max CPS"
+        },
+        "hold_keybind": {
+          "name": "Hold Keybind",
+          "desc": "Active only while the hotkey is held down. If disabled, the hotkey toggles on/off."
+        },
+        "hold_click": {
+          "name": "Hold Click",
+          "desc": "Hold down the click button continuously instead of rapid tapping."
+        },
+        "ground_only": {
+          "name": "Ground Only",
+          "desc": "Only click while the player is on the ground."
+        },
+        "hotkey": {
+          "name": "Hotkey",
+          "desc": "Press/hold to activate the clicker."
+        },
+        "look_at_filter": {
+          "name": "Look At Filter"
+        },
+        "look_at_targets": {
+          "name": "Look At Targets"
+        },
+        "look_at_distance": {
+          "name": "Look At Distance"
+        },
+        "item_filter": {
+          "name": "Item Filter"
+        },
+        "item_name_filters": {
+          "name": "Item Name Filters"
+        },
+        "location_conditions": {
+          "name": "Location Conditions"
+        },
+        "dungeon_only": {
+          "name": "Dungeon Only"
+        },
+        "floor_filter": {
+          "name": "Floor Filter",
+          "option": {
+            "any": "Any"
+          }
+        },
+        "boss_room_only": {
+          "name": "Boss Room Only"
+        },
+        "phase_filter": {
+          "name": "Phase Filter",
+          "option": {
+            "any": "Any"
+          }
+        }
+      }
+    },
+    "autotnt": {
+      "name": "Auto TNT",
+      "desc": "Blows up cracked Catacombs walls with Superboom TNT while you look at them.",
+      "setting": {
+        "button": {
+          "name": "Button",
+          "desc": "Which click blows the wall. Both work; right click is the one the item's own ability is written for.",
+          "option": {
+            "right": "Right",
+            "left": "Left"
+          }
+        },
+        "use_delay": {
+          "name": "Use Delay",
+          "desc": "Wait between taking the TNT and clicking. Nothing needs it to work - it is here so the swap and the click are not the same instant every time.",
+          "unsafe": "Clicking in the same tick you swapped is a gap no hand produces."
+        },
+        "delay_jitter": {
+          "name": "Delay Jitter",
+          "desc": "Up to this many extra ticks are added to each wait, drawn fresh every time.",
+          "unsafe": "With no jitter every boom sits the identical number of ticks after the swap, wall after wall."
+        },
+        "reach": {
+          "name": "Reach",
+          "desc": "How close the wall has to be before it fires. Measured from where you stand to the block's own outline, not to the middle of the space it sits in."
+        },
+        "retries": {
+          "name": "Retries",
+          "desc": "Extra clicks if the wall is still standing afterwards. A wall that broke stops being a target, so these cost nothing in the normal case."
+        },
+        "swap_back": {
+          "name": "Swap Back",
+          "desc": "Put the slot you were holding back once the wall is dealt with. Off leaves you on the TNT."
+        },
+        "swap_back_delay": {
+          "name": "Swap Back Delay",
+          "desc": "How long to keep the TNT out after clicking. One tick is the mechanical floor; more of them is what a hand looks like."
+        }
+      }
+    },
+    "autofireveil": {
+      "name": "Auto Fire Veil",
+      "desc": "Casts Fire Veil every few seconds while you have the wand in your hotbar and the mana for it.",
+      "setting": {
+        "interval": {
+          "name": "Interval",
+          "desc": "Time between casts. Fire Veil lasts 5 seconds and has a 5 second cooldown; a dungeon Mage casts it sooner."
+        },
+        "swap_back": {
+          "name": "Swap Back",
+          "desc": "Put the slot you were holding back after the cast. Off leaves you on the wand."
+        },
+        "min_swap_delay": {
+          "name": "Min Swap Delay",
+          "desc": "Shortest wait between taking the wand and clicking, and again before swapping back. One tick is the floor: the server has to see the wand before the click."
+        },
+        "max_swap_delay": {
+          "name": "Max Swap Delay",
+          "desc": "Longest wait. Each wait is drawn fresh between the two."
+        },
+        "wait_for_rod": {
+          "name": "Wait For Rod",
+          "desc": "Hold off while your fishing line is out, and for a moment after you reel in. Swapping off the rod would pull the line."
+        },
+        "hold_rod_for_veil": {
+          "name": "Hold Rod For Veil",
+          "desc": "Don't let your rod cast right before Fire Veil. With Swap Back on, your rod casts once you're back on it."
+        }
+      }
+    },
+    "rotations": {
+      "name": "Rotations",
+      "desc": "Skill presets for the Blackum Algorithm and the simulated hand behind its turns.",
+      "setting": {
+        "presets": {
+          "name": "Presets",
+          "desc": "Built-in skill levels and your own. AutoSS, Actions and Secret Utils pick one in their Rotation Curve.",
+          "label": "Edit"
+        },
+        "norotate_cam": {
+          "name": "NoRotate Cam",
+          "desc": "While a silent rotation is active, show what the server sees in the top-left corner. Hidden while a shader pack is in use."
+        },
+        "norotate_cam_fps": {
+          "name": "NoRotate Cam FPS",
+          "desc": "How often the view is redrawn. Every redraw renders the world once more."
+        }
+      }
+    },
+    "autoclosechest": {
+      "name": "Auto Close Chest",
+      "desc": "Keeps dungeon secret chests from opening their window.",
+      "setting": {
+        "mode": {
+          "name": "Mode",
+          "desc": "Sneak: sneak as you click a chest, so it counts without opening.\nClose On Open: close the chest window the moment the server opens it.",
+          "option": {
+            "sneak": "Sneak",
+            "close_on_open": "Close On Open"
+          }
+        },
+        "min_sneak_ticks": {
+          "name": "Min Sneak Ticks",
+          "desc": "Shortest time sneak stays held after the click."
+        },
+        "max_sneak_ticks": {
+          "name": "Max Sneak Ticks",
+          "desc": "Longest time sneak stays held after the click. Each click picks a random length between the two."
+        }
+      }
+    },
+    "secrethitboxes": {
+      "name": "Secret Utils",
+      "desc": "Enlarges the hitboxes of buttons, levers, secret skulls and mushrooms, and can click secrets for you.",
+      "setting": {
+        "levers": {
+          "name": "Levers",
+          "desc": "Enlarge lever hitboxes. The Floor 7 lights device levers keep theirs."
+        },
+        "lever_size": {
+          "name": "Lever Size",
+          "desc": "Side of the lever hitbox, in blocks."
+        },
+        "buttons": {
+          "name": "Buttons",
+          "desc": "Enlarge button hitboxes."
+        },
+        "button_size": {
+          "name": "Button Size",
+          "desc": "Side of the button hitbox, in blocks."
+        },
+        "secret_skulls": {
+          "name": "Secret Skulls",
+          "desc": "Give wither essence and redstone key skulls a full-block hitbox."
+        },
+        "mushrooms": {
+          "name": "Mushrooms",
+          "desc": "Give mushrooms a full-block hitbox."
+        },
+        "click_real_hitbox": {
+          "name": "Click Real Hitbox",
+          "desc": "When a click lands only on the enlarged part, cancel it, turn onto the real hitbox and click that instead. A real hitbox that cannot be hit is not clicked at all."
+        },
+        "snap": {
+          "name": "Snap",
+          "desc": "Jump onto the real hitbox and click within a tick instead of turning."
+        },
+        "aim_preset": {
+          "name": "Aim Preset",
+          "desc": "The skill level the Blackum Curve aims at. Edit presets in Settings > Rotations."
+        },
+        "correction_speed": {
+          "name": "Correction Speed",
+          "desc": "How fast the aim turns onto the real hitbox, and back again with No Rotate."
+        },
+        "no_rotate": {
+          "name": "No Rotate",
+          "desc": "Turn only the aim the server sees; your camera stays put."
+        },
+        "click_on_contact": {
+          "name": "Click On Contact",
+          "desc": "Click as soon as the crosshair reaches the real hitbox; the turn still finishes after the click."
+        },
+        "contact_delay": {
+          "name": "Contact Delay",
+          "desc": "Wait a random number of ticks on the real hitbox, up to this many, before an on-contact click."
+        },
+        "aim_spread": {
+          "name": "Aim Spread",
+          "desc": "How much of the real hitbox the corrected aim may land on, as a share of its width, height and depth. The aim point is picked at random inside that share.",
+          "unsafe": "Below 20% every corrected aim lands on nearly the same pixel of the hitbox."
+        },
+        "triggerbot": {
+          "name": "Triggerbot",
+          "desc": "In dungeon rooms, click chests, wither essence and redstone key skulls, and the room's secret levers once each when your crosshair lands on them, and stop breaking them while attack is held so the clicks go through. Uses Click Real Hitbox when that is on."
+        },
+        "trigger_delay": {
+          "name": "Trigger Delay",
+          "desc": "Wait a random number of ticks on a secret, up to this many, before the triggerbot clicks it."
+        }
+      }
+    },
+    "dungeonmapcheats": {
+      "setting": {
+        "cheater_map": {
+          "name": "Cheater Map",
+          "desc": "Show all rooms on the map, including undiscovered ones."
+        },
+        "mode_keybind": {
+          "name": "Mode Keybind",
+          "desc": "Keybind to switch between cheat and legit map mode."
+        },
+        "keybind_mode": {
+          "name": "Keybind Mode",
+          "desc": "Toggle switches mode on press; Hold temporarily switches mode while held down.",
+          "option": {
+            "toggle": "Toggle",
+            "hold": "Hold"
+          }
+        },
+        "highlight_mimic": {
+          "name": "Highlight Mimic",
+          "desc": "Highlight the mimic room on the map."
+        },
+        "instant_room_update": {
+          "name": "Instant Room Update",
+          "desc": "Update entered rooms and their neighbors without waiting for the hotbar map."
+        },
+        "instant_room_update_scope": {
+          "name": "Instant Room Update Scope",
+          "desc": "Choose which runs use instant room updates.",
+          "option": {
+            "all_runs": "All Runs",
+            "solo_clears": "Solo Clears",
+            "party_runs": "Party Runs"
+          }
+        },
+        "mimic_color": {
+          "name": "Mimic Color",
+          "desc": "Color for the mimic room highlight."
+        },
+        "mimic_esp": {
+          "name": "Mimic ESP",
+          "desc": "Highlight the mimic chest in the world."
+        },
+        "mimic_esp_mode": {
+          "name": "Mimic ESP Mode",
+          "desc": "How to render the mimic chest ESP.",
+          "option": {
+            "outline": "Outline",
+            "fill": "Fill",
+            "filled_outline": "Filled Outline"
+          }
+        },
+        "mimic_esp_color": {
+          "name": "Mimic ESP Color",
+          "desc": "Color for the mimic chest ESP."
+        }
+      }
+    },
+    "screenqolcheats": {
+      "setting": {
+        "clear_water_vision": {
+          "name": "Clear Water Vision",
+          "desc": "Removes the fog and the screen overlay while your head is underwater."
+        },
+        "clear_lava_vision": {
+          "name": "Clear Lava Vision",
+          "desc": "Removes the thick fog while your head is in lava."
+        },
+        "clear_effect_vision": {
+          "name": "Clear Effect Vision",
+          "desc": "Removes the fog from Blindness and Darkness, and the Darkness pulse."
+        },
+        "clear_block_vision": {
+          "name": "Clear Block Vision",
+          "desc": "Removes the block texture covering your screen while your head is inside a block."
+        }
+      }
+    },
+    "leapmenucheats": {
+      "setting": {
+        "leap_rotate": {
+          "name": "Leap Rotate",
+          "desc": "After a leap, look where the teammate was looking when you clicked their head. Skipped when they were out of render distance."
+        },
+        "snap": {
+          "name": "Snap",
+          "desc": "Jump to their view instantly instead of turning."
+        },
+        "aim_preset": {
+          "name": "Aim Preset",
+          "desc": "The skill level the Blackum Curve aims at. Edit presets in Settings > Rotations."
+        },
+        "turn_speed": {
+          "name": "Turn Speed",
+          "desc": "How fast the aim turns to their view, and back again with No Rotate."
+        },
+        "no_rotate": {
+          "name": "No Rotate",
+          "desc": "Turn only the aim the server sees; your camera stays put until you move it."
+        },
+        "fast_leap": {
+          "name": "Fast Leap",
+          "desc": "Left-click a Spirit Leap or Infinileap to leap straight to the teammate set below. Opens the menu when nobody is set."
+        },
+        "click_delay": {
+          "name": "Click Delay",
+          "desc": "How long to wait after the leap menu opens before clicking the teammate's head."
+        },
+        "door_opener": {
+          "name": "Door Opener",
+          "desc": "During clear, leap to whoever opened the last Wither door."
+        },
+        "s1_leap": {
+          "name": "S1 Leap",
+          "desc": "From P2 into section 1: leap to this class, a player by name, or whoever is at SS (Location).",
+          "option": {
+            "none": "None",
+            "archer": "Archer",
+            "berserk": "Berserk",
+            "healer": "Healer",
+            "mage": "Mage",
+            "tank": "Tank",
+            "name": "Name",
+            "location": "Location"
+          }
+        },
+        "s1_name": {
+          "name": "S1 Name",
+          "placeholder": "Player name"
+        },
+        "s2_leap": {
+          "name": "S2 Leap",
+          "desc": "From section 1 into section 2: leap to this class, a player by name, or whoever is at EE2 (Location).",
+          "option": {
+            "none": "None",
+            "archer": "Archer",
+            "berserk": "Berserk",
+            "healer": "Healer",
+            "mage": "Mage",
+            "tank": "Tank",
+            "name": "Name",
+            "location": "Location"
+          }
+        },
+        "s2_name": {
+          "name": "S2 Name",
+          "placeholder": "Player name"
+        },
+        "s3_leap": {
+          "name": "S3 Leap",
+          "desc": "From section 2 into section 3: leap to this class, a player by name, or whoever is at EE3 (Location).",
+          "option": {
+            "none": "None",
+            "archer": "Archer",
+            "berserk": "Berserk",
+            "healer": "Healer",
+            "mage": "Mage",
+            "tank": "Tank",
+            "name": "Name",
+            "location": "Location"
+          }
+        },
+        "s3_name": {
+          "name": "S3 Name",
+          "placeholder": "Player name"
+        },
+        "s4_leap": {
+          "name": "S4 Leap",
+          "desc": "From section 3 into section 4: leap to this class, a player by name, or whoever is at Core (Location).",
+          "option": {
+            "none": "None",
+            "archer": "Archer",
+            "berserk": "Berserk",
+            "healer": "Healer",
+            "mage": "Mage",
+            "tank": "Tank",
+            "name": "Name",
+            "location": "Location"
+          }
+        },
+        "s4_name": {
+          "name": "S4 Name",
+          "placeholder": "Player name"
+        }
+      }
+    },
+    "doorutilscheats": {
+      "setting": {
+        "highlight_all_doors": {
+          "name": "Highlight All Doors",
+          "desc": "Highlight every unopened door instead of only the next ones."
+        },
+        "replace_doors": {
+          "name": "Replace Doors",
+          "desc": "Draw wither and blood doors as glass, or hide them as barriers. Only changes how they look.",
+          "option": {
+            "off": "Off",
+            "glass": "Glass",
+            "barrier": "Barrier"
+          }
+        }
+      }
+    },
+    "fixednorotatemovement": {
+      "setting": {
+        "fixed_norotate_movement": {
+          "name": "Fixed NoRotate Movement",
+          "desc": "While NoRotate turns you, your movement keys keep moving you where the camera faces."
+        }
+      }
+    },
+    "invwalk": {
+      "name": "InvWalk",
+      "desc": "Walk with your inventory open. You stop for item clicks and walk again once your cursor is empty.",
+      "setting": {
+        "resume_delay": {
+          "name": "Resume Delay",
+          "desc": "How long your cursor has to stay empty before you walk again. 0 walks again right away."
+        }
+      }
+    },
+    "freecam": {
+      "name": "Freecam",
+      "desc": "Allows you to fly out of your body to inspect the world.",
+      "setting": {
+        "hotkey": {
+          "name": "Hotkey",
+          "desc": "Press/hold to activate Freecam mode."
+        },
+        "hold_mode": {
+          "name": "Hold Mode",
+          "desc": "Active only while the hotkey is held down."
+        },
+        "speed": {
+          "name": "Speed",
+          "desc": "Flight movement speed multiplier."
+        },
+        "show_hands": {
+          "name": "Show Hands",
+          "desc": "Whether to render player hands while in Freecam."
+        }
+      }
+    },
+    "perspective": {
+      "name": "Perspective",
+      "desc": "Allows looking around in a 360 degree third-person view without changing your heading.",
+      "setting": {
+        "hotkey": {
+          "name": "Hotkey",
+          "desc": "Press/hold to activate Perspective mode."
+        },
+        "hold_mode": {
+          "name": "Hold Mode",
+          "desc": "Active only while the hotkey is held down."
+        },
+        "sensitivity": {
+          "name": "Sensitivity",
+          "desc": "Looking sensitivity speed multiplier."
+        },
+        "distance": {
+          "name": "Distance",
+          "desc": "Camera distance in blocks."
+        },
+        "scroll_zoom": {
+          "name": "Scroll Zoom",
+          "desc": "Allows zooming with the mouse scroll wheel."
+        }
+      }
+    },
+    "autorelic": {
+      "name": "Auto Relic",
+      "desc": "Grabs relics in M7 phase 5, then walks the red and orange ones to their cauldrons and places them.",
+      "setting": {
+        "rotation": {
+          "name": "Rotation",
+          "desc": "Smooth turns in a set time, like a practiced flick. Snap faces the target within the same tick.",
+          "unsafe": "No hand turns a hundred degrees between two ticks.",
+          "option": {
+            "smooth": "Smooth",
+            "snap": "Snap"
+          }
+        },
+        "aim_preset": {
+          "name": "Aim Preset",
+          "desc": "The skill level the Blackum Curve aims at. Edit presets in Settings > Rotations."
+        },
+        "rotation_jitter": {
+          "name": "Rotation Jitter",
+          "desc": "Random offset added to each smooth aim point, so repeated grabs and places do not land on the exact same spot."
+        },
+        "no_rotate": {
+          "name": "No Rotate",
+          "desc": "Turn only the direction the server sees; your camera stays put. Walking follows that hidden direction."
+        },
+        "auto_walk": {
+          "name": "Auto Walk",
+          "desc": "Walk a red or orange relic to its cauldron. Pressing W, A, S, D, Space or Shift cancels everything."
+        },
+        "grab_aura": {
+          "name": "Grab Aura",
+          "desc": "Pick up any relic within entity reach."
+        },
+        "place_aura": {
+          "name": "Place Aura",
+          "desc": "Place a red or orange relic as soon as its cauldron is within block reach."
+        },
+        "early_trigger": {
+          "name": "Early Trigger",
+          "desc": "Start the moment a relic is clicked rather than when it lands in your hotbar. Gives up if it has not arrived 5 ticks later."
+        },
+        "leap_to_carrier": {
+          "name": "Leap To Carrier",
+          "desc": "Once green, blue or purple is in your hotbar, leap to whoever took red (for green) or orange (for blue and purple). Falls back to the Archer or Berserk while nobody has."
+        }
+      }
+    },
+    "automask": {
+      "name": "Auto Mask",
+      "desc": "Swaps to your next invincibility item after one saves you.",
+      "setting": {
+        "spirit_mask": {
+          "name": "Spirit Mask",
+          "desc": "Equip the Spirit Mask after a proc."
+        },
+        "bonzo_s_mask": {
+          "name": "Bonzo's Mask",
+          "desc": "Equip Bonzo's Mask after a proc."
+        },
+        "phoenix_pet": {
+          "name": "Phoenix Pet",
+          "desc": "Swap to the Phoenix pet after a proc."
+        },
+        "priority": {
+          "name": "Priority",
+          "desc": "Drag the items into the order to swap to them; the first ready one wins.",
+          "option": {
+            "spirit": "Spirit",
+            "phoenix": "Phoenix",
+            "bonzo": "Bonzo"
+          }
+        },
+        "swap_delay": {
+          "name": "Swap Delay",
+          "desc": "Server ticks to wait after a proc before swapping."
+        },
+        "phoenix_swap": {
+          "name": "Phoenix Swap",
+          "desc": "Rod Swap casts a hotbar fishing rod for an Autopet rule; Pet Menu summons Phoenix from the pets menu.",
+          "option": {
+            "rod_swap": "Rod Swap",
+            "pet_menu": "Pet Menu"
+          }
+        },
+        "boss_only": {
+          "name": "Boss Only",
+          "desc": "Only swap in the boss room."
+        },
+        "phase_3_only": {
+          "name": "Phase 3 Only",
+          "desc": "Only swap during Goldor's phase."
+        },
+        "silent_menus": {
+          "name": "Silent Menus",
+          "desc": "Open the menus without showing them on screen."
+        },
+        "stop_movement": {
+          "name": "Stop Movement",
+          "desc": "Stand still while a hidden menu is open, as you would with it on screen."
+        },
+        "cancel_on_input": {
+          "name": "Cancel On Input",
+          "desc": "Stop the menu task when you press a key or mouse button while a hidden menu is open."
+        },
+        "min_click_delay": {
+          "name": "Min Click Delay",
+          "desc": "Shortest wait before each menu click."
+        },
+        "max_click_delay": {
+          "name": "Max Click Delay",
+          "desc": "Longest wait before each menu click."
+        },
+        "show_progress": {
+          "name": "Show Progress",
+          "desc": "Show the running menu task in a HUD element you can move in the HUD editor."
+        }
+      }
+    },
+    "simonsayscheats": {
+      "setting": {
+        "auto_solve": {
+          "name": "Auto Solve",
+          "desc": "Rotate to and click the buttons for you. Everything below it is inert while this is off."
+        },
+        "no_rotate": {
+          "name": "No Rotate",
+          "desc": "Aim using server-side rotation while your camera stays put."
+        },
+        "override_key": {
+          "name": "Override Key",
+          "desc": "Cuts the solver dead and switches it off, for when it starts doing something stupid. Press it again to turn the same mode back on."
+        },
+        "reset_state": {
+          "name": "Reset State",
+          "desc": "Forget the aim, any owed start clicks and the fact that this round was already started, so it can arm and try again without being switched off and on.",
+          "label": "Reset"
+        },
+        "auto_start": {
+          "name": "Auto Start",
+          "desc": "Click the start button automatically once Goldor speaks."
+        },
+        "start_no_rotate": {
+          "name": "No Rotate",
+          "desc": "Aim using server-side rotation while your camera stays put."
+        },
+        "start_clicks": {
+          "name": "Start Clicks",
+          "desc": "How many times to click the start button."
+        },
+        "start_click_delay": {
+          "name": "Start Click Delay",
+          "desc": "Delay between start clicks."
+        },
+        "restart_on_break": {
+          "name": "Restart On Break",
+          "desc": "Press start again when the device breaks. A failed skip is NOT a break: restarting for one costs more time than simply solving the round out."
+        },
+        "swap_to_leap": {
+          "name": "Swap To Leap",
+          "desc": "Once you finish the device, swap to your Spirit Leap or Infinileap."
+        },
+        "swap_mode": {
+          "name": "Swap Mode",
+          "desc": "Swap: hold the leap.\nSwap and Open: also right-click it to open the leap menu.",
+          "option": {
+            "swap": "Swap",
+            "swap_and_open": "Swap and Open"
+          }
+        },
+        "activation_radius": {
+          "name": "Activation Radius",
+          "desc": "How close to the device you must stand before it does anything. Goldor's line and the device's hologram reach the whole room, so without this it turns your view while someone else is doing the device."
+        },
+        "auto_mode": {
+          "name": "Auto Mode",
+          "desc": "PreAim: hold the aim on the button to press next.\nPath: follow the pattern as it plays, then press.",
+          "option": {
+            "preaim": "PreAim",
+            "path": "Path"
+          }
+        },
+        "auto_delay": {
+          "name": "Auto Delay",
+          "desc": "Minimum ticks between auto clicks.",
+          "unsafe": "Under 3 ticks the clicks land closer together than a human can press."
+        },
+        "aim_preset": {
+          "name": "Aim Preset",
+          "desc": "The skill level the Blackum Curve aims at. Edit presets in Settings > Rotations."
+        },
+        "aim_spread": {
+          "name": "Aim Spread",
+          "desc": "How much of the button each aim may land on, as a share of its real width, height and depth. The aim point is picked at random inside that share.",
+          "unsafe": "Below 20% every aim lands on nearly the same pixel of the button, round after round."
+        },
+        "pre_aim_after_skip": {
+          "name": "Pre-Aim After Skip",
+          "desc": "After an SS skip, look at the button you will press first (the second lantern) as soon as it lights up. It only aims there; the click still waits for the pattern to finish."
+        }
+      }
+    },
+    "clicksettings": {
+      "setting": {
+        "settle_aim_before_clicks": {
+          "name": "Settle Aim Before Clicks",
+          "desc": "Grim DuplicateRotPlace bypass. Before a click that follows a big turn, turn the aim a tiny random amount that stays on the target, and keep the aim still through the click. Not necessary: repeating the exact same turn is unlikely."
+        }
+      }
+    },
+    "rotatesettings": {
+      "setting": {
+        "rotation_jitter": {
+          "name": "Rotation Jitter",
+          "desc": "Random offset added to the point a ROTATE step aims at, so repeated runs do not land on the exact same spot. Has no effect on Insta Snap steps or steps that aim by angle."
+        },
+        "aim_preset": {
+          "name": "Aim Preset",
+          "desc": "The skill level the Blackum Curve aims at. Edit presets in Settings > Rotations."
+        },
+        "rotation_speed": {
+          "name": "Rotation Speed",
+          "desc": "How fast ROTATE turns when the step has no speed of its own. Degrees per tick, like the old builds."
+        },
+        "rotation_humanizer": {
+          "name": "Rotation Humanizer",
+          "desc": "Bowed path, noise and a random aim point, like the old builds' humanizer. Off: a straight, eased turn."
+        },
+        "rotation_curve": {
+          "name": "Rotation Curve",
+          "desc": "How far a humanized turn bows away from a straight line."
+        },
+        "rotation_smoothness": {
+          "name": "Rotation Smoothness",
+          "desc": "0 turns at a constant rate; 1 starts soft and settles slowly."
+        }
+      }
+    },
+    "alignsettings": {
+      "setting": {
+        "disable_silent_align": {
+          "name": "Disable Silent Align",
+          "desc": "Turn off silent alignment during ActionStep ALIGN execution, restoring visual camera snapping and movement input locks."
+        },
+        "align_debugger": {
+          "name": "Align Debugger",
+          "desc": "Enable the 3D visual debugger for alignment (rendering target offset and predicted trajectories in the world)."
+        },
+        "align_timeout": {
+          "name": "Align Timeout",
+          "desc": "Default timeout in seconds for ALIGN action step when not specified by the step."
+        }
+      }
+    },
+    "movementrecorder": {
+      "name": "Movement Recorder",
+      "desc": "Records your movement keys and camera with a hotkey. Save a recording with /b movement save <name> and play it from a Play Movement step or /b movement play.",
+      "setting": {
+        "record_hotkey": {
+          "name": "Record Hotkey",
+          "desc": "Starts a recording, and stops it on the next press."
+        }
+      }
+    },
+    "sneakzones": {
+      "name": "Sneak Zones",
+      "desc": "Holds sneak while you stand in, or are about to walk into, one of your zones.",
+      "setting": {
+        "zones": {
+          "name": "Zones",
+          "desc": "One block box per entry: x1 y1 z1 x2 y2 z2, or x1 z1 x2 z2 for any height. Both corners count as inside.",
+          "placeholder": "33 169 63 35 180 70"
+        },
+        "add_current_block": {
+          "name": "Add Current Block",
+          "desc": "Adds the block you are standing in as a zone of its own.",
+          "label": "Add"
+        },
+        "look_ahead": {
+          "name": "Look-Ahead",
+          "desc": "Sneaks this many ticks before you would reach a zone at your current speed, so you are already slow when you get there."
+        },
+        "minimum_hold": {
+          "name": "Minimum Hold",
+          "desc": "Keeps sneaking this long after you leave a zone."
+        }
+      }
+    },
+    "leveraimbot": {
+      "name": "Lever Aimbot",
+      "desc": "Aims at two levers while you stand in their zones, left-clicks them and lets go once they have flipped.",
+      "setting": {
+        "zone_cooldown": {
+          "name": "Zone Cooldown",
+          "desc": "Once a lever has moved, its zone stays off for a while, even if you walk out and back in."
+        },
+        "cooldown_time": {
+          "name": "Cooldown Time",
+          "desc": "How long a lever's zone stays off after the lever moved."
+        },
+        "first_lever": {
+          "name": "First Lever",
+          "desc": "Lever at 86 128 46. Its zone is set below."
+        },
+        "first_lever_speed": {
+          "name": "First Lever Speed",
+          "desc": "How fast it turns onto the first lever."
+        },
+        "first_lever_reach": {
+          "name": "First Lever Reach",
+          "desc": "How close the first lever has to be, from your eyes to the lever itself."
+        },
+        "second_lever": {
+          "name": "Second Lever",
+          "desc": "Lever at 84 121 34. Its zone is set below."
+        },
+        "second_lever_speed": {
+          "name": "Second Lever Speed",
+          "desc": "How fast it turns onto the second lever."
+        },
+        "second_lever_reach": {
+          "name": "Second Lever Reach",
+          "desc": "How close the second lever has to be, from your eyes to the lever itself."
+        },
+        "first_lever_after_click": {
+          "name": "First Lever After Click",
+          "desc": "Once the first lever has moved: wait, press a key, wait again, then right-click once."
+        },
+        "first_lever_key": {
+          "name": "First Lever Key",
+          "desc": "The key pressed after the first lever moved. Unbound: no key, only the right-click."
+        },
+        "first_lever_key_delay": {
+          "name": "First Lever Key Delay",
+          "desc": "Wait after the first lever moved, before the key."
+        },
+        "first_lever_right_click_delay": {
+          "name": "First Lever Right Click Delay",
+          "desc": "Wait after the key, before the right-click."
+        },
+        "second_lever_after_click": {
+          "name": "Second Lever After Click",
+          "desc": "Once the second lever has moved: wait, press a key, wait again, then right-click once."
+        },
+        "second_lever_key": {
+          "name": "Second Lever Key",
+          "desc": "The key pressed after the second lever moved. Unbound: no key, only the right-click."
+        },
+        "second_lever_key_delay": {
+          "name": "Second Lever Key Delay",
+          "desc": "Wait after the second lever moved, before the key."
+        },
+        "second_lever_right_click_delay": {
+          "name": "Second Lever Right Click Delay",
+          "desc": "Wait after the key, before the right-click."
+        },
+        "first_lever_zone": {
+          "name": "First Lever Zone",
+          "desc": "Where you have to stand for the first lever: two corners, six whole numbers."
+        },
+        "first_lever_rotate_after": {
+          "name": "First Lever Rotate After",
+          "desc": "After the right-click, wait and then turn somewhere."
+        },
+        "first_lever_rotate_delay": {
+          "name": "First Lever Rotate Delay",
+          "desc": "Wait after the right-click, before the turn."
+        },
+        "first_lever_rotate_speed": {
+          "name": "First Lever Rotate Speed",
+          "desc": "How fast the turn is."
+        },
+        "first_lever_rotate_target": {
+          "name": "First Lever Rotate Target",
+          "desc": "Angles: turn to a yaw and pitch.\nPoint: look at a spot in the world.",
+          "option": {
+            "angles": "Angles",
+            "point": "Point"
+          }
+        },
+        "first_lever_rotate_yaw": {
+          "name": "First Lever Rotate Yaw",
+          "desc": "Yaw to turn to."
+        },
+        "first_lever_rotate_pitch": {
+          "name": "First Lever Rotate Pitch",
+          "desc": "Pitch to turn to."
+        },
+        "first_lever_rotate_x": {
+          "name": "First Lever Rotate X",
+          "desc": "X of the spot to look at."
+        },
+        "first_lever_rotate_y": {
+          "name": "First Lever Rotate Y",
+          "desc": "Y of the spot to look at."
+        },
+        "first_lever_rotate_z": {
+          "name": "First Lever Rotate Z",
+          "desc": "Z of the spot to look at."
+        },
+        "second_lever_zone": {
+          "name": "Second Lever Zone",
+          "desc": "Where you have to stand for the second lever: two corners, six whole numbers."
+        },
+        "second_lever_rotate_after": {
+          "name": "Second Lever Rotate After",
+          "desc": "After the right-click, wait and then turn somewhere."
+        },
+        "second_lever_rotate_delay": {
+          "name": "Second Lever Rotate Delay",
+          "desc": "Wait after the right-click, before the turn."
+        },
+        "second_lever_rotate_speed": {
+          "name": "Second Lever Rotate Speed",
+          "desc": "How fast the turn is."
+        },
+        "second_lever_rotate_target": {
+          "name": "Second Lever Rotate Target",
+          "desc": "Angles: turn to a yaw and pitch.\nPoint: look at a spot in the world.",
+          "option": {
+            "angles": "Angles",
+            "point": "Point"
+          }
+        },
+        "second_lever_rotate_yaw": {
+          "name": "Second Lever Rotate Yaw",
+          "desc": "Yaw to turn to."
+        },
+        "second_lever_rotate_pitch": {
+          "name": "Second Lever Rotate Pitch",
+          "desc": "Pitch to turn to."
+        },
+        "second_lever_rotate_x": {
+          "name": "Second Lever Rotate X",
+          "desc": "X of the spot to look at."
+        },
+        "second_lever_rotate_y": {
+          "name": "Second Lever Rotate Y",
+          "desc": "Y of the spot to look at."
+        },
+        "second_lever_rotate_z": {
+          "name": "Second Lever Rotate Z",
+          "desc": "Z of the spot to look at."
+        },
+        "first_lever_no_rotate": {
+          "name": "First Lever No Rotate",
+          "desc": "Aims at the first lever without moving your camera (silent aim) and clicks along that aim."
+        },
+        "first_lever_timeout": {
+          "name": "First Lever Timeout",
+          "desc": "Gives up on the first lever after this long without it moving, until you leave its zone. 0: no timeout."
+        },
+        "first_lever_rotate_capture": {
+          "name": "First Lever Rotate Capture",
+          "desc": "Sets yaw and pitch to where you are looking right now.",
+          "label": "Use current view"
+        },
+        "first_lever_rotate_look": {
+          "name": "First Lever Rotate Look",
+          "desc": "Sets X, Y and Z to the middle of the block you are looking at right now.",
+          "label": "Use looked-at block"
+        },
+        "second_lever_no_rotate": {
+          "name": "Second Lever No Rotate",
+          "desc": "Aims at the second lever without moving your camera (silent aim) and clicks along that aim."
+        },
+        "second_lever_timeout": {
+          "name": "Second Lever Timeout",
+          "desc": "Gives up on the second lever after this long without it moving, until you leave its zone. 0: no timeout."
+        },
+        "second_lever_rotate_capture": {
+          "name": "Second Lever Rotate Capture",
+          "desc": "Sets yaw and pitch to where you are looking right now.",
+          "label": "Use current view"
+        },
+        "second_lever_rotate_look": {
+          "name": "Second Lever Rotate Look",
+          "desc": "Sets X, Y and Z to the middle of the block you are looking at right now.",
+          "label": "Use looked-at block"
+        }
+      }
+    }
+  },
+  "secret_hitboxes": {
+    "blocked": "Something got in the way of the click",
+    "unreachable": "Real hitbox out of reach"
+  },
+  "simon_says_cheats": {
+    "overridden": "Auto Simon Says: overridden, now off.",
+    "resumed": "Auto Simon Says: back on.",
+    "no_leap": "Auto Simon Says: no Spirit Leap or Infinileap in your hotbar."
+  },
+  "auto_relic": {
+    "cancelled": "Auto Relic: cancelled by your input.",
+    "cancelled_title": "Relic cancelled",
+    "no_relic": "Auto Relic: the relic never arrived, stopped.",
+    "leap_no_target": "Auto Relic: found nobody to leap to.",
+    "leap_none": "Auto Relic: no Spirit Leap in your hotbar.",
+    "leap_no_menu": "Auto Relic: the leap menu did not open.",
+    "leap_not_in_menu": "Auto Relic: %s is not in the leap menu."
+  },
+  "leap_menu_cheats": {
+    "no_leap": "Fast Leap: no Spirit Leap or Infinileap in your hotbar.",
+    "no_menu": "Fast Leap: the leap menu did not open.",
+    "not_in_menu": "Fast Leap: %s is not in the leap menu.",
+    "nobody": "Fast Leap: can't find anyone to leap to."
+  },
+  "rotation_presets": {
+    "title": "Presets",
+    "built_in": "Built in",
+    "note_built_in": "Built in and read-only. Duplicate it to make your own.",
+    "name_placeholder": "Preset name",
+    "new": "New Preset",
+    "done": "Done",
+    "duplicate": "Duplicate",
+    "rename": "Rename",
+    "delete": "Delete",
+    "delete_confirm": "Delete %s?",
+    "field": {
+      "speed": "Aim Speed",
+      "reaction": "Reaction",
+      "precision": "Precision",
+      "tracking": "Tracking",
+      "steadiness": "Steadiness"
+    }
+  },
+  "auto_mask": {
+    "none_left": "Auto Mask: no invincibility left, back to your previous pet.",
+    "phoenix_timeout": "Auto Mask: Phoenix did not proc within 5s, back to your previous pet.",
+    "equipping": "Auto Mask: equipping %s.",
+    "equip_failed": "Auto Mask: could not equip %s.",
+    "summoning": "Auto Mask: swapping to Phoenix.",
+    "summon_failed": "Auto Mask: could not summon %s.",
+    "rod_swap": "Auto Mask: rod swapping.",
+    "no_rod": "Auto Mask: no fishing rod in your hotbar.",
+    "rod_failed": "Auto Mask: the rod cast did not go through."
+  },
+  "hud": {
+    "auto_mask": "Auto Mask",
+    "norotate_cam": "NoRotate Cam"
+  },
+  "actions": {
+    "step_type": {
+      "align": "Align",
+      "attack": "Attack / Mine",
+      "move_keybinds": "Move Keybinds",
+      "press_keybind": "Press Keybind",
+      "rotate": "Rotate Camera",
+      "stop": "Stop Inertia",
+      "switch_slot": "Switch Slot",
+      "use_item": "Use Item",
+      "walk_to": "Walk To",
+      "look_at": "Look At",
+      "play_movement": "Play Movement",
+      "air_move_to": "Air Move To",
+      "block_movement_keys": "Block Movement Keys"
+    },
+    "step": {
+      "stop_help": "Cancels player movement inertia.",
+      "walk_to_help": "Leave X and Z at 0 to walk to the waypoint that runs this step.",
+      "play_movement_empty": "No movements saved yet. Record one with the Movement Recorder hotkey, then /b movement save <name>.",
+      "play_movement_help": "Opening any screen (Esc) stops the playback.",
+      "air_move_to_help": "Leave X and Z at 0 to fly to the waypoint that runs this step. It waits until you are in the air, then steers until you land.",
+      "block_movement_keys_help": "Your own movement keys do nothing for this long. Steps that move you, like Walk To or Move Keybinds, still work. Cancelling the steps lifts it.",
+      "walk_look_ground_help": "Looks at the ground at the walk target before walking.",
+      "walk_look_point_help": "Looks at this point and keeps looking at it while walking.",
+      "walk_switch_look_help": "Once you have walked past this block, the view turns smoothly to the second point and stays on it."
+    },
+    "steps": {
+      "slot": "Slot %d",
+      "stop_inertia": "Stop Inertia"
+    },
+    "graph": {
+      "prop": {
+        "hold_for": "Hold for",
+        "instant_snap": "Instant snap",
+        "keys": "Keys",
+        "look_after": "Look after align",
+        "look_coordinates": "Look at coordinates",
+        "look_time": "Look time",
+        "perfect_align": "Don't wait for perfect align",
+        "slot": "Slot",
+        "use_coordinates": "Use coordinates",
+        "speed": "Speed",
+        "no_rotate": "No rotate until next",
+        "arrival_radius": "Arrival radius",
+        "speed_correction": "Speed correction %",
+        "sneak": "Sneak",
+        "exact_finish": "Exact finish (Align)",
+        "look_at_target": "Look at target first",
+        "movement": "Movement",
+        "rotation_speed": "Speed (°/tick, 0 = global)",
+        "end_on_landing": "Steer until landing",
+        "timeout_optional": "Timeout (0 = none)",
+        "timeout_align": "Timeout (0 = Align setting)",
+        "block_walk": "Block WASD",
+        "block_jump": "Block jump",
+        "block_sneak": "Block sneak",
+        "block_sprint": "Block sprint",
+        "duration": "Duration",
+        "align_to_start": "Align to start first",
+        "walk_look": "Look",
+        "walk_look_direction": "Direction (keep pitch)",
+        "walk_look_pitch": "Direction + pitch",
+        "walk_look_ground": "Ground at target",
+        "walk_look_point": "Look at point",
+        "look_x": "Look X",
+        "look_y": "Look Y",
+        "look_z": "Look Z",
+        "walk_turn_first": "Turn before walking",
+        "walk_switch_look": "Switch look on the way",
+        "walk_switch_x": "Switch at X",
+        "walk_switch_z": "Switch at Z",
+        "walk_switch_look_x": "Then look X",
+        "walk_switch_look_y": "Then look Y",
+        "walk_switch_look_z": "Then look Z"
+      }
+    }
+  },
+  "movement": {
+    "cannot_play_recording": "Cannot play a movement while recording.",
+    "cannot_record_playing": "Cannot record while a movement is playing.",
+    "not_found": "Movement '%s' not found.",
+    "recording_started": "Movement recording started. Press the hotkey again to stop.",
+    "recording_empty": "Recording stopped, but nothing was recorded.",
+    "recording_stopped": "Recording stopped: %d ticks (%s s). Save it with /b movement save <name>.",
+    "recording_max": "Recording stopped: the maximum length of 10 minutes was reached.",
+    "stopped": "Stopped the movement.",
+    "nothing_playing": "No movement is playing.",
+    "help": "Movement Recorder: record with its hotkey, then:",
+    "list_empty": "No movements saved yet.",
+    "list": "Saved movements: %s",
+    "invalid_name": "Name may only contain letters, numbers, _ and - (max 32 characters).",
+    "stop_first": "Stop the recording first (press the hotkey again).",
+    "nothing_recorded": "No recorded movement yet. Record one with the hotkey first.",
+    "save_failed": "Could not save movement: %s",
+    "replaced": "Replaced movement '%s' (%d ticks).",
+    "saved": "Saved movement '%s' (%d ticks).",
+    "playing": "Playing movement '%s'. Press Esc to cancel.",
+    "deleted": "Deleted movement '%s'.",
+    "start_missed": "Could not reach the start of the movement exactly; playing from here."
+  }
+}
